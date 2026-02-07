@@ -66,7 +66,7 @@ python worker/worker.py
 
 ### Authentication
 
-#### `POST /register`
+#### `POST auth/register`
 
 Register a new user.
 
@@ -86,7 +86,7 @@ Register a new user.
 }
 ```
 
-#### `POST /login`
+#### `POST auth/login`
 
 Login to get a JWT access token.
 
@@ -107,7 +107,7 @@ Login to get a JWT access token.
 
 ### Jobs
 
-#### `POST /jobs`
+#### `POST api/jobs`
 
 Submit a new job. Requires a valid JWT token.
 
@@ -130,7 +130,7 @@ Authorization: Bearer <access_token>
 }
 ```
 
-#### `GET /jobs`
+#### `GET api/jobs`
 
 List jobs. Requires a valid JWT token.
 *   Users can only see their own jobs.
@@ -155,7 +155,7 @@ Authorization: Bearer <access_token>
 
 ### Admin
 
-#### `GET /admin/dlq`
+#### `GET api/admin/dlq`
 
 View the Dead Letter Queue. Requires a valid JWT token with an "admin" role.
 
